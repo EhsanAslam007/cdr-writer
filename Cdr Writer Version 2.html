@@ -1,0 +1,2651 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/cdr-fav-icon.webp" type="image/x-icon">
+  <title>CDR Writer Australia - Professional CDR Writing Services</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:wght@700;800;900&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --o: #E28B22;
+      --od: #c4761a;
+      --ol: #f5a94e;
+      --dk: #1A1830;
+      --dk2: #252342;
+      --dk3: #332F55;
+      --wh: #ffffff;
+      --bg: #fdf8f3;
+      --mu: #7a6f6b;
+      --brd: #f0e8dd;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--wh);
+      color: var(--dk);
+      overflow-x: hidden;
+    }
+
+    /* TOPBAR */
+    .topbar {
+      background: var(--dk);
+      color: rgba(255, 255, 255, 0.7);
+      padding: 9px 0;
+      font-size: 12.5px;
+    }
+
+    .tb-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .topbar a {
+      color: var(--ol);
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .topbar a:hover {
+      color: var(--wh);
+    }
+
+    /* NAV */
+    nav {
+      background: #E28B22;
+      backdrop-filter: blur(12px);
+      border-bottom: 2px solid var(--o);
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      box-shadow: 0 2px 24px rgba(42, 38, 36, .08);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 21px;
+      font-weight: 900;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: -.3px;
+      transition: color 0.5s ease;
+    }
+
+    .logo span {
+      color: #ffffff;
+    }
+
+    .cdr-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 120px;
+      height: 120px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 8px 13px;
+      border-radius: 7px;
+      transition: all .2s;
+    }
+
+    .nav-links a:hover {
+      background: var(--bg);
+      color: var(--o);
+    }
+
+    .nav-cta {
+      background: var(--dk2) !important;
+      color: var(--wh) !important;
+      padding: 9px 20px !important;
+      font-weight: 700 !important;
+      border-radius: 8px !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--od) !important;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(226, 139, 34, .3) !important;
+    }
+
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      font-size: 22px;
+      background: none;
+      border: none;
+      color: var(--dk);
+      padding: 4px;
+    }
+
+    .mob-menu {
+      display: none;
+      background: var(--wh);
+      border-top: 1px solid var(--brd);
+      padding: 12px 24px 20px;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .mob-menu.open {
+      display: flex;
+    }
+
+    .mob-menu a {
+      color: var(--dk);
+      text-decoration: none;
+      font-size: 14px;
+      padding: 11px 0;
+      border-bottom: 1px solid #f5f0eb;
+      font-weight: 500;
+    }
+
+    .mob-menu a:hover {
+      color: var(--ol);
+    }
+
+    /* ═══ HERO ═══ */
+    .hero {
+      background: var(--dk);
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-canvas {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 24px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 56px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(226, 139, 34, .13);
+      border: 1px solid rgba(226, 139, 34, .28);
+      border-radius: 100px;
+      padding: 6px 16px;
+      color: var(--ol);
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 22px;
+      letter-spacing: .3px;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--o);
+      border-radius: 50%;
+      animation: pdot 1.8s ease-in-out infinite;
+    }
+
+    @keyframes pdot {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: .4;
+        transform: scale(1.5);
+      }
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 54px;
+      line-height: 1.12;
+      color: var(--wh);
+      margin-bottom: 18px;
+      letter-spacing: -.5px;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--o);
+    }
+
+    .hero-desc {
+      color: #a8a09b;
+      font-size: 16.5px;
+      line-height: 1.75;
+      margin-bottom: 32px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-main {
+      background: var(--o);
+      color: var(--wh);
+      padding: 14px 26px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all .25s;
+      border: none;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .btn-main:hover {
+      background: var(--od);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(226, 139, 34, .35);
+    }
+
+    .btn-ghost {
+      border: 1.5px solid rgba(255, 255, 255, .22);
+      color: var(--wh);
+      padding: 14px 26px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all .25s;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--o);
+      color: var(--o);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 44px;
+    }
+
+    .hs {
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(255, 255, 255, .07);
+      border-radius: 14px;
+      padding: 20px 16px;
+      text-align: center;
+      transition: all .3s;
+    }
+
+    .hs:hover {
+      border-color: rgba(226, 139, 34, .3);
+      background: rgba(226, 139, 34, .05);
+    }
+
+    .hs-n {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1;
+    }
+
+    .hs-l {
+      font-size: 11.5px;
+      color: #8a8078;
+      margin-top: 5px;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+    }
+
+    /* hero form card */
+    .hcard {
+      background: rgba(255, 255, 255, .06);
+      border: 1px solid rgba(255, 255, 255, .11);
+      border-radius: 22px;
+      padding: 34px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hcard h3 {
+      color: var(--wh);
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .fg {
+      margin-bottom: 14px;
+    }
+
+    .fg label {
+      display: block;
+      font-size: 12px;
+      color: #9e9590;
+      margin-bottom: 5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+    }
+
+    .fg input,
+    .fg select {
+      width: 100%;
+      padding: 11px 15px;
+      background: rgba(255, 255, 255, .07);
+      border: 1px solid rgba(255, 255, 255, .13);
+      border-radius: 8px;
+      color: var(--wh);
+      font-size: 13.5px;
+      font-family: 'Inter', sans-serif;
+      outline: none;
+      transition: border-color .2s;
+    }
+
+    .fg input::placeholder {
+      color: #5a5350;
+    }
+
+    .fg input:focus,
+    .fg select:focus {
+      border-color: var(--o);
+    }
+
+    .fg select option {
+      background: #2A2624;
+    }
+
+    .fsub {
+      width: 100%;
+      background: var(--o);
+      color: var(--wh);
+      border: none;
+      padding: 13px;
+      border-radius: 9px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      transition: all .2s;
+      margin-top: 6px;
+    }
+
+    .fsub:hover {
+      background: var(--od);
+    }
+
+    /* TRUST BAR */
+    .tbar {
+      background: var(--bg);
+      border-bottom: 1px solid var(--brd);
+      padding: 18px 0;
+      overflow: hidden;
+    }
+
+    .tbar-track {
+      display: flex;
+      gap: 48px;
+      animation: scroll-x 25s linear infinite;
+      width: max-content;
+    }
+
+    .tbar-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes scroll-x {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .ti {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--dk3);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .ti-ic {
+      width: 32px;
+      height: 32px;
+      background: var(--o);
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--wh);
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    /* SECTIONS */
+    .sec {
+      padding: 92px 0;
+    }
+
+    .sec-alt {
+      background: var(--bg);
+    }
+
+    .sec-dk {
+      background: var(--dk);
+    }
+
+    .cont {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .sec-eye {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--o);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .sec-h {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      font-weight: 900;
+      line-height: 1.18;
+      color: var(--dk);
+      margin-bottom: 14px;
+      letter-spacing: -.3px;
+    }
+
+    .sec-h.wh {
+      color: var(--wh);
+    }
+
+    .sec-p {
+      font-size: 16px;
+      color: var(--mu);
+      line-height: 1.75;
+      max-width: 560px;
+    }
+
+    .sec-p.wh {
+      color: #a0998f;
+    }
+
+    .sec-hd {
+      margin-bottom: 56px;
+    }
+
+    .sec-hd.ct {
+      text-align: center;
+    }
+
+    .sec-hd.ct .sec-p {
+      margin: 0 auto;
+    }
+
+    /* ABOUT / INTRO */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .about-img {
+      border-radius: 20px;
+      background: linear-gradient(135deg, var(--dk) 0%, var(--dk2) 100%);
+      height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-img::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 50%, rgba(226, 139, 34, .2), transparent 60%);
+    }
+
+    .about-img-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 64px;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1;
+      z-index: 1;
+      text-align: center;
+    }
+
+    .abt-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .abadge {
+      background: var(--bg);
+      border: 1.5px solid var(--brd);
+      border-radius: 100px;
+      padding: 7px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--dk3);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .abadge span {
+      color: var(--o);
+    }
+
+    /* WHY CARDS */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .wc {
+      background: var(--wh);
+      border: 1px solid var(--brd);
+      border-radius: 18px;
+      padding: 28px;
+      transition: all .35s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .wc::after {
+      content: '';
+      position: absolute;
+      bottom: -50px;
+      right: -50px;
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, rgba(226, 139, 34, .08), transparent);
+      border-radius: 50%;
+      transition: all .35s;
+    }
+
+    .wc:hover {
+      border-color: var(--o);
+      transform: translateY(-5px);
+      box-shadow: 0 16px 48px rgba(226, 139, 34, .1);
+    }
+
+    .wc:hover::after {
+      bottom: -20px;
+      right: -20px;
+    }
+
+    .wc-ic {
+      width: 52px;
+      height: 52px;
+      background: rgba(226, 139, 34, .1);
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      margin-bottom: 16px;
+      transition: all .35s;
+    }
+
+    .wc:hover .wc-ic {
+      background: var(--o);
+    }
+
+    .wc h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--dk);
+      margin-bottom: 9px;
+    }
+
+    .wc p {
+      font-size: 13.5px;
+      color: var(--mu);
+      line-height: 1.65;
+    }
+
+    /* SERVICES */
+    .svc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 22px;
+    }
+
+    .sc {
+      background: var(--wh);
+      border: 1.5px solid var(--brd);
+      border-radius: 18px;
+      padding: 26px;
+      transition: all .32s;
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sc-shine {
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(226, 139, 34, .06), transparent);
+      transition: left .5s;
+    }
+
+    .sc:hover .sc-shine {
+      left: 140%;
+    }
+
+    .sc:hover {
+      border-color: transparent;
+      box-shadow: 0 12px 40px rgba(42, 38, 36, .09);
+      transform: translateY(-4px);
+    }
+
+    .sc-tag {
+      display: inline-flex;
+      background: rgba(226, 139, 34, .1);
+      color: var(--o);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+      padding: 4px 10px;
+      border-radius: 100px;
+      margin-bottom: 13px;
+    }
+
+    .sc h3 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--dk);
+      margin-bottom: 9px;
+    }
+
+    .sc p {
+      font-size: 13px;
+      color: var(--mu);
+      line-height: 1.65;
+    }
+
+    .sc-arr {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--o);
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-top: 14px;
+      text-decoration: none;
+      transition: gap .2s;
+    }
+
+    .sc:hover .sc-arr {
+      gap: 9px;
+    }
+
+    .sv.rv{
+      transition: transform 0.4s ease-out,
+        opacity 0.6s ease-out,
+        box-shadow 0.3s ease-out;
+    }
+
+    .sc.rv:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    /* PROCESS */
+    .proc-wrap {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      position: relative;
+    }
+
+    .proc-wrap::before {
+      content: '';
+      position: absolute;
+      top: 40px;
+      left: 12.5%;
+      right: 12.5%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--o), var(--ol));
+      z-index: 0;
+    }
+
+    .ps {
+      text-align: center;
+      padding: 0 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .ps-num {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: var(--dk);
+      border: 3px solid var(--o);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--o);
+      margin: 0 auto 20px;
+      transition: all .3s;
+      position: relative;
+    }
+
+    .ps:hover .ps-num {
+      background: var(--o);
+      color: var(--wh);
+      transform: scale(1.08);
+    }
+
+    .ps h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--wh);
+      margin-bottom: 9px;
+    }
+
+    .ps p {
+      font-size: 13px;
+      color: #9e9590;
+      line-height: 1.65;
+    }
+
+    /* SAMPLES SLIDER */
+    .samples-sec {
+      background: var(--dk);
+      padding: 92px 0;
+      overflow-x: clip;
+    }
+
+    .samples-viewport {
+      overflow-x: clip;
+      overflow-y: visible;
+      margin-top: 0;
+    }
+
+    .slider-track {
+      display: flex;
+      gap: 24px;
+      animation: slide-cards 22s linear infinite;
+      width: max-content;
+      margin-top: 48px;
+    }
+
+    .slider-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes slide-cards {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .sample-card {
+      position: relative;
+      width: 260px;
+      height: 316px;
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, .05);
+      border: 1px solid rgba(255, 255, 255, .1);
+      border-radius: 16px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transform-origin: center center;
+      transition: transform .45s cubic-bezier(.22, 1, .36, 1),
+        box-shadow .45s ease,
+        border-color .45s ease;
+      z-index: 1;
+      will-change: transform;
+    }
+
+    .sample-card:hover {
+      border-color: var(--o);
+      transform: translateY(-12px) scale(1.1);
+      box-shadow: 0 35px 80px rgba(226, 139, 34, .3);
+      z-index: 30;
+    }
+
+    .sample-thumb {
+      flex: 0 0 220px;
+      background: linear-gradient(135deg, var(--dk2), #1a1614);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      transition: flex-basis .45s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .sample-card:hover .sample-thumb {
+      flex-basis: 316px;
+      /* fixed value instead of `auto` — this is what was breaking the animation */
+      flex-grow: 0;
+      flex-shrink: 0;
+    }
+
+    .sample-thumb::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 40%, rgba(226, 139, 34, .15), transparent 65%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .sample-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      position: relative;
+      z-index: 1;
+      display: block;
+      transform: scale(1.08);
+      transition: transform .5s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .sample-card:hover .sample-thumb img {
+      transform: scale(1);
+    }
+
+    .sample-pdf-icon {
+      font-size: 48px;
+      z-index: 1;
+      filter: drop-shadow(0 4px 12px rgba(226, 139, 34, .3));
+    }
+
+    .sample-info {
+      flex: 0 0 96px;
+      padding: 16px;
+      overflow: hidden;
+      opacity: 1;
+      transition: flex-basis .45s cubic-bezier(.22, 1, .36, 1),
+        padding .45s ease,
+        opacity .25s ease;
+    }
+
+    .sample-card:hover .sample-info {
+      flex-basis: 0;
+      padding: 0 16px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .sample-tag {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .8px;
+      color: var(--o);
+      margin-bottom: 6px;
+    }
+
+    .sample-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--wh);
+      line-height: 1.4;
+    }
+
+    .sample-meta {
+      font-size: 11.5px;
+      color: #7a7068;
+      margin-top: 5px;
+    }
+
+    /* TESTIMONIALS */
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
+    .tc {
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(255, 255, 255, .09);
+      border-radius: 18px;
+      padding: 28px;
+      transition: all .3s;
+      position: relative;
+    }
+
+    .tc:hover {
+      border-color: rgba(226, 139, 34, .25);
+      background: rgba(226, 139, 34, .04);
+    }
+
+    .tc-stars {
+      color: var(--o);
+      font-size: 15px;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    .tc blockquote {
+      font-size: 13.5px;
+      color: #c5bfba;
+      line-height: 1.75;
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    .tc-auth {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .tc-av {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--o);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--wh);
+      font-weight: 800;
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+
+    .tc-nm {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--wh);
+    }
+
+    .tc-rl {
+      font-size: 12px;
+      color: #7a7068;
+    }
+
+    .tc-quote {
+      position: absolute;
+      top: 20px;
+      right: 24px;
+      font-size: 48px;
+      color: rgba(226, 139, 34, .1);
+      font-family: 'Playfair Display', serif;
+      line-height: 1;
+    }
+
+    /* PRICING */
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 26px;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .pc:hover {
+      border-color: var(--o);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 48px rgba(226, 139, 34, .15);
+    }
+
+    .pc {
+      background: var(--wh);
+      border: 2px solid var(--brd);
+      border-radius: 22px;
+      padding: 36px;
+      transition: all .3s;
+      position: relative;
+    }
+
+    .pc.feat {
+      border-color: var(--o);
+      box-shadow: 0 24px 64px rgba(226, 139, 34, .18);
+    }
+
+    .feat-badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--o);
+      color: var(--wh);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 5px 18px;
+      border-radius: 100px;
+      white-space: nowrap;
+      letter-spacing: .3px;
+    }
+
+    .pc-name {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--mu);
+    }
+
+    .pc-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 52px;
+      font-weight: 900;
+      color: var(--dk);
+      margin: 12px 0 4px;
+      line-height: 1;
+    }
+
+    .pc-price sup {
+      font-size: 24px;
+      vertical-align: super;
+      margin-right: 2px;
+    }
+
+    .pc-price sub {
+      font-size: 17px;
+      vertical-align: baseline;
+      color: var(--mu);
+      font-weight: 400;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .pc-note {
+      font-size: 13px;
+      color: var(--mu);
+      margin-bottom: 24px;
+    }
+
+    .pc-feats {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 28px;
+    }
+
+    .pc-feats li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13.5px;
+      color: var(--dk3);
+    }
+
+    .pc-feats li::before {
+      content: '✓';
+      background: rgba(226, 139, 34, .12);
+      color: var(--o);
+      font-weight: 800;
+      font-size: 12px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .pc.feat.rv.rd1.in,
+    .pc.rv.in {
+      transition: transform 0.4s ease-out,
+        opacity 0.4s ease-out,
+        box-shadow 0.3s ease-out;
+    }
+
+    .pc.feat.rv.rd1.in:hover,
+    .pc.rv.in:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 740px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fi {
+      background: var(--wh);
+      border: 1px solid var(--brd);
+      border-radius: 13px;
+      overflow: hidden;
+    }
+
+    .fq {
+      padding: 19px 22px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--dk);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: color .2s;
+      user-select: none;
+    }
+
+    .fq:hover {
+      color: var(--o);
+    }
+
+    .fq .arr {
+      width: 28px;
+      height: 28px;
+      background: rgba(226, 139, 34, .1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--o);
+      font-size: 18px;
+      transition: transform .3s;
+      flex-shrink: 0;
+    }
+
+    .fq.open .arr {
+      transform: rotate(45deg);
+      background: var(--o);
+      color: var(--wh);
+    }
+
+    .fa {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .4s ease, padding .3s;
+    }
+
+    .fa.open {
+      max-height: 220px;
+      padding: 0 22px 18px;
+    }
+
+    .fa p {
+      font-size: 13.5px;
+      color: var(--mu);
+      line-height: 1.75;
+    }
+
+    /* CTA STRIP */
+    .cta-strip {
+      background: var(--o);
+      padding: 76px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-strip::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .08);
+    }
+
+    .cta-strip::after {
+      content: '';
+      position: absolute;
+      bottom: -80px;
+      left: -40px;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, .06);
+    }
+
+    .cta-strip h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      color: var(--wh);
+      margin-bottom: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-strip p {
+      font-size: 16.5px;
+      color: rgba(255, 255, 255, .85);
+      margin-bottom: 34px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn-wh {
+      background: var(--wh);
+      color: var(--o);
+      padding: 14px 32px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all .25s;
+      display: inline-block;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn-wh:hover {
+      background: var(--dk);
+      color: var(--wh);
+      transform: translateY(-2px);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--dk);
+      color: var(--wh);
+      padding: 64px 0 32px;
+    }
+
+    .ft-grid {
+      display: grid;
+      grid-template-columns: 1.8fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 44px;
+    }
+
+    .ft-brand p {
+      font-size: 13.5px;
+      color: #8a8078;
+      line-height: 1.75;
+      margin-top: 14px;
+      max-width: 280px;
+    }
+
+    .ft-col h4 {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--wh);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: .8px;
+    }
+
+    .ft-col a {
+      display: block;
+      font-size: 13px;
+      color: #8a8078;
+      text-decoration: none;
+      margin-bottom: 9px;
+      transition: color .2s;
+    }
+
+    .ft-col a:hover {
+      color: var(--ol);
+    }
+
+    .ft-bottom {
+      border-top: 1px solid rgba(255, 255, 255, .07);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12.5px;
+      color: #6a625e;
+    }
+
+    .ft-bottom a {
+      color: #7a7068;
+      text-decoration: none;
+      margin-left: 14px;
+      transition: color .2s;
+    }
+
+    .ft-bottom a:hover {
+      color: var(--ol);
+    }
+
+    /* ═══ WHATSAPP WIDGET ═══ */
+    #wa-widget {
+      position: fixed;
+      bottom: 28px;
+      left: 28px;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .wa-fab {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      cursor: pointer;
+      box-shadow: 0 6px 24px rgba(37, 211, 102, .4);
+      border: none;
+      transition: transform .3s, box-shadow .3s;
+      animation: wa-idle 3s 4s infinite;
+    }
+
+    .wa-fab:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 32px rgba(37, 211, 102, .5);
+      animation: none;
+    }
+
+    @keyframes wa-idle {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.06);
+      }
+    }
+
+    .wa-chat-box {
+      background: var(--wh);
+      border-radius: 18px;
+      width: 310px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, .18);
+      transform-origin: bottom left;
+      transform: scale(0.85) translateY(16px);
+      opacity: 0;
+      transition: transform .5s cubic-bezier(.22, 1, .36, 1),
+        opacity .4s ease;
+      pointer-events: none;
+      position: absolute;
+      bottom: 70px;
+      left: 0;
+      max-height: calc(100vh - 170px);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wa-chat-box.open {
+      transform: scale(1) translateY(0);
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .wa-head {
+      background: #075E54;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .wa-av {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .wa-head-info h4 {
+      color: var(--wh);
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .wa-head-info p {
+      color: rgba(255, 255, 255, .65);
+      font-size: 11.5px;
+    }
+
+    .wa-head-close {
+      margin-left: auto;
+      background: none;
+      border: none;
+      color: rgba(255, 255, 255, .7);
+      cursor: pointer;
+      font-size: 20px;
+      line-height: 1;
+      padding: 2px 4px;
+      border-radius: 4px;
+      transition: color .2s;
+    }
+
+    .wa-head-close:hover {
+      color: var(--wh);
+    }
+
+    .wa-body {
+      background: #ECE5DD;
+      padding: 16px;
+      flex: 1;
+      overflow-y: auto;
+    }
+
+    .wa-msg {
+      background: var(--wh);
+      border-radius: 0 12px 12px 12px;
+      padding: 12px 14px;
+      max-width: 90%;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    .wa-msg.show {
+      opacity: 1;
+      transform: translateY(0);
+      transition: all .4s ease;
+    }
+
+    .wa-msg p {
+      font-size: 13px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .wa-msg .wt {
+      font-size: 10.5px;
+      color: #aaa;
+      text-align: right;
+      margin-top: 4px;
+    }
+
+    .wa-foot {
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .wa-go {
+      background: #25D366;
+      color: var(--wh);
+      border: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      width: 100%;
+      font-family: 'Inter', sans-serif;
+      transition: background .2s;
+      text-decoration: none;
+      display: block;
+      text-align: center;
+    }
+
+    .wa-go:hover {
+      background: #1db855;
+    }
+
+    .wa-later {
+      background: none;
+      border: 1px solid #ddd;
+      color: #999;
+      padding: 9px 18px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      cursor: pointer;
+      width: 100%;
+      font-family: 'Inter', sans-serif;
+      transition: all .2s;
+    }
+
+    .wa-later:hover {
+      border-color: #bbb;
+      color: #666;
+    }
+
+    .wa-tooltip {
+      background: var(--dk);
+      color: var(--wh);
+      font-size: 12.5px;
+      padding: 8px 14px;
+      border-radius: 100px;
+      white-space: nowrap;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, .2);
+      font-weight: 500;
+      opacity: 0;
+      transform: translateX(-8px);
+      transition: all .4s;
+    }
+
+    .wa-tooltip.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* CANVAS PARTICLES */
+    canvas#particles {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* REVEAL */
+    .rv {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: all 0.5s ease-out;
+    }
+
+
+    .rv.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    .rd1 {
+      transition-delay: .1s;
+    }
+
+    .rd2 {
+      transition-delay: .2s;
+    }
+
+    .rd3 {
+      transition-delay: .3s;
+    }
+
+    .rd4 {
+      transition-delay: .4s;
+    }
+
+    /* NUMBER COUNTER */
+    .count-num {
+      display: inline-block;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:960px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-img {
+        height: 260px;
+      }
+
+      .proc-wrap {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+
+      .proc-wrap::before {
+        display: none;
+      }
+
+      .ft-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hamburger {
+        display: block;
+      }
+    }
+
+    @media(max-width:600px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .sec-h {
+        font-size: 30px;
+      }
+
+      .hero-stats {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero-btns {
+        flex-direction: column;
+      }
+
+      .proc-wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .ft-grid {
+        grid-template-columns: 1fr;
+      }
+
+      #wa-widget {
+        bottom: 20px;
+        left: 16px;
+      }
+
+      .wa-chat-box {
+        width: calc(100vw - 40px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ═══ WHATSAPP WIDGET (bottom-left, not blocking) ═══ -->
+  <div id="wa-widget">
+    <div class="wa-chat-box" id="waChatBox">
+      <div class="wa-head">
+        <div class="wa-av"><img src="images/imgi_104_md_5af2d4c95ac7b-removebg-preview.png" alt="WhatsAppLogo"
+            style="width: 60px;height: 60px;"></div>
+        <div class="wa-head-info">
+          <h4>CDR Writer Australia</h4>
+          <p>🟢 Online · Replies instantly</p>
+        </div>
+        <button class="wa-head-close" onclick="closeWA()">✕</button>
+      </div>
+      <div class="wa-body">
+        <div class="wa-msg" id="wm1">
+          <p>👋 Hi! Welcome to <strong>CDR Writer Australia</strong>.</p>
+          <div class="wt">now</div>
+        </div>
+        <div class="wa-msg" id="wm2">
+          <p>We help engineers get their CDR, RPL & Skills Assessment approved by Engineers Australia, ACS & more.</p>
+          <div class="wt">now</div>
+        </div>
+        <div class="wa-msg" id="wm3">
+          <p>💬 Chat with us for a <strong>FREE consultation</strong>!</p>
+          <div class="wt">now</div>
+        </div>
+      </div>
+      <div class="wa-foot">
+        <a href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+          target="_blank" class="wa-go">💬 Start Chat on WhatsApp</a>
+        <button class="wa-later" onclick="closeWA()">Maybe later</button>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button class="wa-fab" id="waFab" onclick="toggleWA()" title="Chat on WhatsApp"><img
+          src="images/imgi_104_md_5af2d4c95ac7b-removebg-preview.png" alt="WhatsAppLogo"
+          style="width: 70px;height: 70px;"></button>
+      <div class="wa-tooltip" id="waTooltip">Chat with us!</div>
+    </div>
+  </div>
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="logo"><img src="images/cdr-dark-logo.png" alt="Cdr Logo" class="cdr-logo"></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#samples">Samples</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+          target="_blank" class="nav-cta">Free Consultation</a>
+      </div>
+      <button class="hamburger" onclick="document.getElementById('mobMenu').classList.toggle('open')">☰</button>
+    </div>
+    <div class="mob-menu" id="mobMenu">
+      <a href="#about" onclick="this.closest('.mob-menu').classList.remove('open')">About</a>
+      <a href="#services" onclick="this.closest('.mob-menu').classList.remove('open')">Services</a>
+      <a href="#process" onclick="this.closest('.mob-menu').classList.remove('open')">Process</a>
+      <a href="#samples" onclick="this.closest('.mob-menu').classList.remove('open')">Samples</a>
+      <a href="#pricing" onclick="this.closest('.mob-menu').classList.remove('open')">Pricing</a>
+      <a href="#faq" onclick="this.closest('.mob-menu').classList.remove('open')">FAQ</a>
+      <a href="https://api.whatsapp.com/send/?phone=61483968416" target="_blank">Free Consultation →</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="particles"></canvas>
+    <div class="hero-inner">
+      <div>
+        <div class="hero-pill"><span class="pulse-dot"></span> Australia's Trusted CDR Experts Since 2015</div>
+        <h1>Expert CDR Writing for <em>Engineers Australia</em> Migration</h1>
+        <p class="hero-desc">High-quality, customised CDR review and guidance services from experienced engineers.
+          Domain-specific expertise across Civil, Mechanical, Electrical, ICT and 20+ engineering fields.</p>
+        <div class="hero-btns">
+          <a href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            target="_blank" class="btn-main">💬 Get Free
+            Consultation</a>
+          <a href="#services" class="btn-ghost">Our Services →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hs rv">
+            <div class="hs-n count-num" data-target="1000">0</div>
+            <div class="hs-l">CDRs Approved</div>
+          </div>
+          <div class="hs rv rd1">
+            <div class="hs-n count-num" data-target="98">0</div>
+            <div class="hs-l">% Success Rate</div>
+          </div>
+          <div class="hs rv rd2">
+            <div class="hs-n count-num" data-target="20">0</div>
+            <div class="hs-l">Engineering Fields</div>
+          </div>
+        </div>
+      </div>
+      <div class="hcard rv rd2">
+        <h3>📋 Get a Free Quote</h3>
+        <div class="fg"><label>Full Name</label><input type="text" id="fullName" placeholder="e.g. Ahmed Khan" required>
+        </div>
+        <div class="fg"><label>Email Address</label><input type="email" id="email" placeholder="you@email.com" required>
+        </div>
+        <div class="fg"><label>Service Needed</label>
+          <select id="service" required>
+            <option value="" disabled selected hidden>Select a service</option>
+            <option>CDR for Engineers Australia</option>
+            <option>Career Episodes Writing</option>
+            <option>Summary Statement</option>
+            <option>CPD Report Writing</option>
+            <option>ACS RPL Report</option>
+            <option>VETASSESS / TRA</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="fg"><label>Engineering Field</label><input type="text" id="engField"
+            placeholder="e.g. Civil Engineer, ICT Analyst" required></div>
+        <button class="fsub" onclick="goWA()">Get My Free Quote via WhatsApp →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST SCROLL -->
+  <div class="tbar">
+    <div class="tbar-track" id="ttrack">
+      <div class="ti">
+        <div class="ti-ic">✓</div> Plagiarism-Free Documents
+      </div>
+      <div class="ti">
+        <div class="ti-ic">🔒</div> 100% Confidential
+      </div>
+      <div class="ti">
+        <div class="ti-ic">⚡</div> On-Time Delivery
+      </div>
+      <div class="ti">
+        <div class="ti-ic">🎯</div> EA Compliant
+      </div>
+      <div class="ti">
+        <div class="ti-ic">♾️</div> Unlimited Revisions
+      </div>
+      <div class="ti">
+        <div class="ti-ic">🏅</div> Experienced Engineers
+      </div>
+      <div class="ti">
+        <div class="ti-ic">🌏</div> 20+ Engineering Fields
+      </div>
+      <div class="ti">
+        <div class="ti-ic">💬</div> 24/7 Support
+      </div>
+      <div class="ti">
+        <div class="ti-ic">✓</div> Plagiarism-Free Documents
+      </div>
+      <div class="ti">
+        <div class="ti-ic">🔒</div> 100% Confidential
+      </div>
+      <div class="ti">
+        <div class="ti-ic">⚡</div> On-Time Delivery
+      </div>
+      <div class="ti">
+        <div class="ti-ic">🎯</div> EA Compliant
+      </div>
+      <div class="ti">
+        <div class="ti-ic">♾️</div> Unlimited Revisions
+      </div>
+      <div class="ti">
+        <div class="ti-ic">🏅</div> Experienced Engineers
+      </div>
+      <div class="ti">
+        <div class="ti-ic">🌏</div> 20+ Engineering Fields
+      </div>
+      <div class="ti">
+        <div class="ti-ic">💬</div> 24/7 Support
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="cont">
+      <div class="about-grid">
+        <div>
+          <div class="sec-eye rv">About Us</div>
+          <h2 class="sec-h rv">A Group of Engineering & ICT Professionals</h2>
+          <p class="sec-p rv" style="margin-bottom:20px;">CDR Writer Australia is a group of experienced engineering and
+            ICT professionals providing high-quality, customised CDR review, RPL report writing, and KA02 report writing
+            services. We offer domain-specific expertise to help you achieve a positive skills assessment.</p>
+          <p class="sec-p rv">We also provide Australian visa consultation to help you find better pathways to
+            Australian immigration. Our skilled engineers have reviewed and guided thousands of CDR reports across all
+            engineering disciplines.</p>
+          <div class="abt-badges rv" style="margin-top:24px;">
+            <div class="abadge"><span>✓</span> Engineers Australia</div>
+            <div class="abadge"><span>✓</span> ACS Australia</div>
+            <div class="abadge"><span>✓</span> IPENZ New Zealand</div>
+            <div class="abadge"><span>✓</span> NER Australia</div>
+            <div class="abadge"><span>✓</span> P.Eng Canada</div>
+            <div class="abadge"><span>✓</span> VETASSESS</div>
+          </div>
+        </div>
+        <div class="about-img rv rd2">
+          <div>
+            <div class="about-img-text">CDR</div>
+            <div style="text-align:center;margin-top:16px;">
+              <div style="color:var(--o);font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;">
+                Professional Excellence</div>
+              <div style="color:rgba(255,255,255,.4);font-size:12px;margin-top:4px;">Engineers Australia Compliant</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="sec sec-alt">
+    <div class="cont">
+      <div class="sec-hd ct">
+        <div class="sec-eye rv">Why Choose Us</div>
+        <h2 class="sec-h rv">Why Engineers Trust CDR Writer Australia</h2>
+        <p class="sec-p rv">We've helped over 1,000 engineers secure successful skills assessments. Here's what sets us
+          apart.</p>
+      </div>
+      <div class="why-grid">
+        <div class="wc rv">
+          <div class="wc-ic">🎯</div>
+          <h3>Domain-Specific Expertise</h3>
+          <p>Our team comprises experienced engineers from all disciplines — Civil, Mechanical, Electrical, ICT, and
+            more — ensuring technically accurate CDR reports.</p>
+        </div>
+        <div class="wc rv rd1">
+          <div class="wc-ic">📄</div>
+          <h3>100% Original Content</h3>
+          <p>Every CDR we prepare is fully original, custom-written for your unique experience, and thoroughly checked
+            for plagiarism before delivery.</p>
+        </div>
+        <div class="wc rv rd2">
+          <div class="wc-ic">✅</div>
+          <h3>First-Attempt Approvals</h3>
+          <p>Our deep knowledge of Engineers Australia, ACS, and other authority requirements consistently delivers
+            first-attempt approval outcomes for our clients.</p>
+        </div>
+        <div class="wc rv rd3">
+          <div class="wc-ic">⚡</div>
+          <h3>On-Time Delivery</h3>
+          <p>We respect your visa timelines. Every project is delivered on schedule with thorough quality checks — no
+            last-minute surprises.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services">
+    <div class="cont">
+      <div class="sec-hd">
+        <div class="sec-eye rv">Our Services</div>
+        <h2 class="sec-h rv">CDR & Skills Assessment Services</h2>
+        <p class="sec-p rv">Comprehensive document preparation and guidance for skilled migrants across multiple
+          assessing authorities.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="sc rv">
+          <div class="sc-shine"></div>
+          <div class="sc-tag">Engineers Australia</div>
+          <h3>CDR Report Writing</h3>
+          <p>Complete CDR preparation including 3 Career Episodes, Summary Statement, and CPD — all compliant with EA
+            guidelines.</p><a
+            href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            class="sc-arr" target="_blank">Get
+            Started →</a>
+        </div>
+        <div class="sc rv rd1">
+          <div class="sc-shine"></div>
+          <div class="sc-tag">Engineers Australia</div>
+          <h3>Career Episodes Writing</h3>
+          <p>Expert structuring of your engineering career episodes, highlighting your skills, responsibilities, and
+            competencies effectively.</p><a
+            href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            class="sc-arr" target="_blank">Get Started →</a>
+        </div>
+        <div class="sc rv rd2">
+          <div class="sc-shine"></div>
+          <div class="sc-tag">Engineers Australia</div>
+          <h3>Summary Statement</h3>
+          <p>Precise summary statements mapping your competencies to Engineers Australia's competency elements for a
+            strong application.</p><a
+            href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            class="sc-arr" target="_blank">Get Started →</a>
+        </div>
+        <div class="sc rv">
+          <div class="sc-shine"></div>
+          <div class="sc-tag">Engineers Australia</div>
+          <h3>CPD Report Writing</h3>
+          <p>Professionally organised CPD list covering your training, conferences, workshops, and development
+            activities — within 1 A4 page.</p><a
+            href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            class="sc-arr" target="_blank">Get Started →</a>
+        </div>
+        <div class="sc rv rd1">
+          <div class="sc-shine"></div>
+          <div class="sc-tag">ACS Australia</div>
+          <h3>RPL Writing Services</h3>
+          <p>Recognition of Prior Learning report writing for ACS skill assessments — structured to highlight your ICT
+            experience and qualifications.</p><a
+            href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            class="sc-arr" target="_blank">Get Started →</a>
+        </div>
+        <div class="sc rv rd1">
+          <div class="sc-shine"></div>
+          <div class="sc-tag">Canada</div>
+          <h3>P.Eng Competency</h3>
+          <p>Professional guidance on preparing your Professional Engineer (P.Eng) competency reports for Canadian
+            licensing authorities.</p><a
+            href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            class="sc-arr" target="_blank">Get Started →</a>
+        </div>
+        <div class="sc rv rd2">
+          <div class="sc-shine"></div>
+          <div class="sc-tag">Australia</div>
+          <h3>Visa Consultation</h3>
+          <p>Australian visa consultation to help you find the best migration pathways, understand ANZSCO codes, and
+            plan your move to Australia.</p><a
+            href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            class="sc-arr" target="_blank">Get Started →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sec sec-dk" id="process">
+    <div class="cont">
+      <div class="sec-hd ct">
+        <div class="sec-eye rv" style="color:var(--ol)">How It Works</div>
+        <h2 class="sec-h wh rv">Simple 4-Step Process</h2>
+        <p class="sec-p wh rv">From first contact to final approval — we make the CDR process straightforward and
+          stress-free.</p>
+      </div>
+      <div class="proc-wrap">
+        <div class="ps rv">
+          <div class="ps-num">1</div>
+          <h3>Consult & Discuss</h3>
+          <p>Share your engineering background, qualifications, and target ANZSCO code with our consultants for a free
+            assessment.</p>
+        </div>
+        <div class="ps rv rd1">
+          <div class="ps-num">2</div>
+          <h3>Submit Your Drafts</h3>
+          <p>Provide your CV, work history, and project details. Our engineers evaluate your experience and plan your
+            CDR structure.</p>
+        </div>
+        <div class="ps rv rd2">
+          <div class="ps-num">3</div>
+          <h3>Expert Drafting</h3>
+          <p>Our domain-specific engineers write and refine your Career Episodes, Summary Statement, and CPD to EA
+            standards.</p>
+        </div>
+        <div class="ps rv rd3">
+          <div class="ps-num">4</div>
+          <h3>Review & Submit</h3>
+          <p>Final plagiarism check, quality review, and one-on-one guidance before you confidently submit to Engineers
+            Australia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAMPLES SLIDER -->
+  <section class="samples-sec" id="samples">
+    <div class="cont">
+      <div class="sec-hd ct">
+        <div class="sec-eye rv" style="color:var(--ol)">Sample Work</div>
+        <h2 class="sec-h wh rv">View Our Successful Assessments</h2>
+        <p class="sec-p wh rv">Browse a selection of our approved CDR reports across various engineering disciplines.
+        </p>
+      </div>
+    </div>
+    <div style="overflow:hidden;margin-top:0;">
+      <div class="slider-track" id="sliderTrack">
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <div class="sample-thumb">
+              <img src="images/work sample 1.jpeg" alt="Civil Engineer CDR Sample">
+            </div>
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">ACS letter</div>
+            <div class="sample-title">Developer Programmer</div>
+            <div class="sample-meta">ANZSCO 261312 Approved ✓</div>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <img src="images/work sample 2.jpeg" alt="Civil Engineer CDR Sample">
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">Engineers Australia</div>
+            <div class="sample-title">Engineering Technologist</div>
+            <div class="sample-meta">ANZSCO 233914 Approved ✓</div>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <img src="images/work sample 3.jpeg" alt="Civil Engineer CDR Sample">
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">Engineers Australia</div>
+            <div class="sample-title">Biomedical Engineer</div>
+            <div class="sample-meta">ANZSCO 233913 Approved ✓</div>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <img src="images/work sample 4.jpeg" alt="Civil Engineer CDR Sample">
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">Engineers Australia</div>
+            <div class="sample-title">Electrical Engineer</div>
+            <div class="sample-meta">ANZSCO 233311 Approved ✓</div>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <img src="images/work sample 5.jpeg" alt="Civil Engineer CDR Sample">
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">VETASSESS</div>
+            <div class="sample-title">Economist</div>
+            <div class="sample-meta">ANZSCO 224311 Approved ✓</div>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <img src="images/work sample 6.jpeg" alt="Civil Engineer CDR Sample">
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">VETASSESS</div>
+            <div class="sample-title">Civil Engineering Technician</div>
+            <div class="sample-meta">ANZSCO 312212 Approved ✓</div>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <img src="images/work sample 7.jpeg" alt="Civil Engineer CDR Sample">
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">Engineers Australia</div>
+            <div class="sample-title">Biomedical EngineerL</div>
+            <div class="sample-meta">ANZSCO 233913 Approved ✓</div>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <img src="images/work sample 8.jpeg" alt="Civil Engineer CDR Sample">
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">VETASSESS</div>
+            <div class="sample-title">Construction Project Manager</div>
+            <div class="sample-meta">ANZSCO 133111 Approved ✓</div>
+          </div>
+        </div>
+        <!-- duplicate for seamless loop -->
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <img src="images/work sample 9.jpeg" alt="Civil Engineer CDR Sample">
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">VETASSESS</div>
+            <div class="sample-title">Construction Project Manager</div>
+            <div class="sample-meta">ANZSCO 133111 Approved ✓</div>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="sample-thumb">
+            <img src="images/work sample 10.jpeg" alt="Civil Engineer CDR Sample">
+          </div>
+          <div class="sample-info">
+            <div class="sample-tag">VETASSESS</div>
+            <div class="sample-title">Construction Project Manager</div>
+            <div class="sample-meta">ANZSCO 133111 Approved ✓</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="sec sec-dk">
+    <div class="cont">
+      <div class="sec-hd ct">
+        <div class="sec-eye rv" style="color:var(--ol)">Client Reviews</div>
+        <h2 class="sec-h wh rv">Hands-Down, the Best CDR Writers!</h2>
+        <p class="sec-p wh rv">Real feedback from engineers we've helped migrate to Australia.</p>
+      </div>
+      <div class="test-grid">
+        <div class="tc rv">
+          <div class="tc-quote">"</div>
+          <div class="tc-stars">★★★★★</div>
+          <blockquote>"Hands-down, the best CDR writer! I was guided throughout the entire process. My CDR was approved
+            on the first attempt. Highly recommend to any engineer planning to migrate."</blockquote>
+          <div class="tc-auth">
+            <div class="tc-av">JJ</div>
+            <div>
+              <div class="tc-nm">Jose Johnson</div>
+              <div class="tc-rl">Civil Engineer — Philippines</div>
+            </div>
+          </div>
+        </div>
+        <div class="tc rv rd1">
+          <div class="tc-quote">"</div>
+          <div class="tc-stars">★★★★★</div>
+          <blockquote>"I absolutely loved their work ethics and dedication. Their domain-specific knowledge was
+            impressive. Needless to say, I got accepted by Engineers Australia without any issues."</blockquote>
+          <div class="tc-auth">
+            <div class="tc-av">BP</div>
+            <div>
+              <div class="tc-nm">Benjamin Patel</div>
+              <div class="tc-rl">Mechanical Engineer — India</div>
+            </div>
+          </div>
+        </div>
+        <div class="tc rv rd2">
+          <div class="tc-quote">"</div>
+          <div class="tc-stars">★★★★★</div>
+          <blockquote>"Thank you so much for guiding and mentoring me through the CDR writing process. The team was
+            professional, responsive, and genuinely cared about my success."</blockquote>
+          <div class="tc-auth">
+            <div class="tc-av">RH</div>
+            <div>
+              <div class="tc-nm">Rebecca Harrison</div>
+              <div class="tc-rl">Electrical Engineer — UK</div>
+            </div>
+          </div>
+        </div>
+        <div class="tc rv rd1">
+          <div class="tc-quote">"</div>
+          <div class="tc-stars">★★★★★</div>
+          <blockquote>"As someone whose English is not strong, I was not confident writing my own career episode. CDR
+            Writer Australia reviewed my work, corrected grammar, and made it truly professional."</blockquote>
+          <div class="tc-auth">
+            <div class="tc-av">SS</div>
+            <div>
+              <div class="tc-nm">Sarah Sanchez</div>
+              <div class="tc-rl">ICT Analyst — Pakistan</div>
+            </div>
+          </div>
+        </div>
+        <div class="tc rv rd2">
+          <div class="tc-quote">"</div>
+          <div class="tc-stars">★★★★★</div>
+          <blockquote>"Precise and result-driven. My RPL report for ACS was prepared to the highest standard. The
+            consultant understood exactly what the assessors look for. Outstanding service."</blockquote>
+          <div class="tc-auth">
+            <div class="tc-av">AK</div>
+            <div>
+              <div class="tc-nm">Ahmed Khan</div>
+              <div class="tc-rl">Software Engineer — UAE</div>
+            </div>
+          </div>
+        </div>
+        <div class="tc rv rd3">
+          <div class="tc-quote">"</div>
+          <div class="tc-stars">★★★★★</div>
+          <blockquote>"Top-notch CDR writer in Australia. The team is highly knowledgeable and helped me through a very
+            complex application. My CDR was structured perfectly and approved with ease."</blockquote>
+          <div class="tc-auth">
+            <div class="tc-av">MR</div>
+            <div>
+              <div class="tc-nm">Mohammed Rashid</div>
+              <div class="tc-rl">Structural Engineer — Egypt</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="sec sec-alt" id="pricing">
+    <div class="cont">
+      <div class="sec-hd ct">
+        <div class="sec-eye rv">Pricing</div>
+        <h2 class="sec-h rv">Transparent, All-Inclusive Pricing</h2>
+        <p class="sec-p rv">Complete CDR package — 3 career episodes, 1 summary statement, 1 CPD report. No hidden fees.
+        </p>
+      </div>
+      <div class="price-grid">
+        <div class="pc rv">
+          <div class="pc-name">Standard</div>
+          <div class="pc-price"><sup>$</sup>799<sub> AUD</sub></div>
+          <div class="pc-note">Full CDR Package · 15-day delivery</div>
+          <ul class="pc-feats">
+            <li>3 Career Episodes</li>
+            <li>1 Summary Statement</li>
+            <li>1 CPD Report</li>
+            <li>Resume Update</li>
+            <li>After Care Support</li>
+            <li>Plagiarism Check</li>
+          </ul>
+          <a href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            target="_blank" class="btn-main" style="width:100%;justify-content:center;">Get Started →</a>
+        </div>
+        <div class="pc feat rv rd1">
+          <div class="feat-badge">⭐ Most Popular</div>
+          <div class="pc-name">Premium</div>
+          <div class="pc-price"><sup>$</sup>1199<sub> AUD</sub></div>
+          <div class="pc-note">Full CDR + Priority · 10-day delivery</div>
+          <ul class="pc-feats">
+            <li>3 Career Episodes</li>
+            <li>1 Summary Statement</li>
+            <li>1 CPD Report</li>
+            <li>Resume Update</li>
+            <li>Priority 10-Day Delivery</li>
+            <li>Unlimited Revisions</li>
+            <li>Dedicated Consultant</li>
+            <li>One-on-One Coaching</li>
+          </ul>
+          <a href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            target="_blank" class="btn-main" style="width:100%;justify-content:center;">Get Started →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="cont">
+      <div class="sec-hd ct">
+        <div class="sec-eye rv">FAQ</div>
+        <h2 class="sec-h rv">Frequently Asked Questions</h2>
+        <p class="sec-p rv">Still have questions? <a
+            href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            target="_blank" style="color:var(--o);font-weight:600;">Chat with us on WhatsApp</a> — we're available 24/7.
+        </p>
+      </div>
+      <div class="faq-list">
+        <div class="fi rv">
+          <div class="fq" onclick="faqToggle(this)">What is a CDR and why is it required for Australian migration?<div
+              class="arr">+</div>
+          </div>
+          <div class="fa">
+            <p>A Competency Demonstration Report (CDR) is a set of documents required by Engineers Australia to assess
+              the skills and qualifications of engineers seeking skilled migration to Australia. It includes three
+              Career Episodes, a Summary Statement, and a CPD list demonstrating your engineering competence.</p>
+          </div>
+        </div>
+        <div class="fi rv">
+          <div class="fq" onclick="faqToggle(this)">What are the CDR word limits I should follow?<div class="arr">+
+            </div>
+          </div>
+          <div class="fa">
+            <p>For Career Episodes, each episode should be a minimum of 1,000 and a maximum of 2,500 words. The Summary
+              Statement should be more than 1 page. For CPD listing, keep the content within one A4 page.</p>
+          </div>
+        </div>
+        <div class="fi rv">
+          <div class="fq" onclick="faqToggle(this)">How long does it take to complete a CDR?<div class="arr">+</div>
+          </div>
+          <div class="fa">
+            <p>On average, preparing a CDR can take several weeks to a few months depending on the complexity and how
+              quickly you provide information. With our service, standard delivery is 15 days and priority delivery is
+              10 days.</p>
+          </div>
+        </div>
+        <div class="fi rv">
+          <div class="fq" onclick="faqToggle(this)">Are your CDR documents plagiarism-free?<div class="arr">+</div>
+          </div>
+          <div class="fa">
+            <p>Absolutely. All documents we prepare are 100% original and custom-written based on your unique
+              engineering experience. Every document undergoes a thorough plagiarism check using professional tools
+              before delivery.</p>
+          </div>
+        </div>
+        <div class="fi rv">
+          <div class="fq" onclick="faqToggle(this)">What engineering fields do you cover?<div class="arr">+</div>
+          </div>
+          <div class="fa">
+            <p>We cover all engineering disciplines including Civil, Structural, Mechanical, Electrical, Electronics,
+              Chemical, Environmental, Mining, Petroleum, Aeronautical, Software, ICT, and more — with domain-specific
+              engineers for each field.</p>
+          </div>
+        </div>
+        <div class="fi rv">
+          <div class="fq" onclick="faqToggle(this)">Do you also help with ACS RPL reports?<div class="arr">+</div>
+          </div>
+          <div class="fa">
+            <p>Yes. We provide comprehensive RPL (Recognition of Prior Learning) report writing services for ACS
+              Australia assessments, covering all ICT ANZSCO codes including Software Engineers, ICT Business Analysts,
+              Systems Administrators, and more.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="cont">
+      <h2>Ready to Start Your Australian Journey?</h2>
+      <p>Join over 1,000 engineers who've secured their Skills Assessment with our expert guidance.</p>
+      <a href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+        target="_blank" class="btn-wh">💬 Get Free Consultation
+        Now</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="cont">
+      <div class="ft-grid">
+        <div class="ft-brand">
+          <div class="logo" style="font-size:20px;">CDR<span>Writer</span>.net</div>
+          <p>A group of experienced engineering and ICT professionals providing high-quality CDR review, RPL, and skills
+            assessment writing services. Not affiliated with Engineers Australia.</p>
+        </div>
+        <div class="ft-col">
+          <h4>Services</h4>
+          <a href="#">CDR Report Writing</a>
+          <a href="#">Career Episodes</a>
+          <a href="#">Summary Statement</a>
+          <a href="#">CPD Report</a>
+          <a href="#">ACS RPL Report</a>
+          <a href="#">KA02 / IPENZ NZ</a>
+          <a href="#">NER Australia</a>
+          <a href="#">P.Eng Canada</a>
+        </div>
+        <div class="ft-col">
+          <h4>Quick Links</h4>
+          <a href="#about">About Us</a>
+          <a href="#samples">CDR Samples</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQs</a>
+          <a href="https://api.whatsapp.com/send/?phone=61483968416" target="_blank">Contact Us</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+      <div class="ft-bottom">
+        <span>© 2026 CDRWriterAustralia.net · All rights reserved · Independent Service</span>
+        <div><a href="#">Terms</a><a href="#">Refund Policy</a></div>
+      </div>
+    </div>
+    <!-- TOPBAR -->
+    <div class="topbar">
+      <div class="tb-inner">
+        <span>🇦🇺 Independent CDR Consultation — Not affiliated with Engineers Australia</span>
+        <span>📞 <a
+            href="https://api.whatsapp.com/send/?phone=923286054236&text=Hi%2C%20I%27d%20like%20a%20free%20consultation"
+            target="_blank">+92-328-6954-236</a> &nbsp;|&nbsp; ✉️ <a
+            href="mailto:shoaibakram1243@gmail.com">shoaibakram1243@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    //Logo
+    // const logo = document.querySelector('.logo');
+    // const colors = ['var(--wh)', 'var(--dk2)'];
+    // let current = 0;
+
+    // function switchColor() {
+    //   current = current === 0 ? 1 : 0;
+    //   logo.style.color = colors[current];
+
+    // Random interval between 1s and 4s
+    //   const randomDelay = Math.random() * 3000 + 1000;
+    //   setTimeout(switchColor, randomDelay);
+    // }
+
+    // // Start after random delay
+    // setTimeout(switchColor, Math.random() * 3000 + 1000);
+    // ═══ PARTICLES CANVAS ═══
+    (function () {
+      const c = document.getElementById('particles'), ctx = c.getContext('2d');
+      let W, H, pts = [];
+      function resize() { W = c.width = c.offsetWidth; H = c.height = c.offsetHeight; }
+      resize(); window.addEventListener('resize', () => { resize(); init(); });
+      function rand(a, b) { return Math.random() * (b - a) + a; }
+      function init() { pts = []; for (let i = 0; i < 55; i++)pts.push({ x: rand(0, W), y: rand(0, H), r: rand(.5, 2), vx: rand(-.3, .3), vy: rand(-.3, .3), a: rand(.1, .5) }); }
+      init();
+      function draw() {
+        ctx.clearRect(0, 0, W, H);
+        pts.forEach(p => {
+          p.x += p.vx; p.y += p.vy;
+          if (p.x < 0 || p.x > W) p.vx *= -1;
+          if (p.y < 0 || p.y > H) p.vy *= -1;
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(226,139,34,${p.a})`; ctx.fill();
+        });
+        for (let i = 0; i < pts.length; i++)for (let j = i + 1; j < pts.length; j++) {
+          const d = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
+          if (d < 120) { ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.strokeStyle = `rgba(226,139,34,${.08 * (1 - d / 120)})`; ctx.lineWidth = .5; ctx.stroke(); }
+        }
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+
+    // ═══ WHATSAPP WIDGET ═══
+    // ═══ WHATSAPP WIDGET ═══
+    let waOpen = false;
+    let isHoveringWA = false;
+    let waCloseTimer;
+
+    function toggleWA() {
+      waOpen = !waOpen;
+      const box = document.getElementById('waChatBox');
+      box.classList.toggle('open', waOpen);
+      if (waOpen) showMsgs();
+    }
+
+    function closeWA() {
+      waOpen = false;
+      document.getElementById('waChatBox').classList.remove('open');
+    }
+
+    function showMsgs() {
+      const msgs = ['wm1', 'wm2', 'wm3'];
+      msgs.forEach((id, i) => {
+        const el = document.getElementById(id);
+        el.classList.remove('show');
+        setTimeout(() => el.classList.add('show'), (i + 1) * 450);
+      });
+    }
+
+    const waWidget = document.getElementById('wa-widget');
+    const waChatBox = document.getElementById('waChatBox');
+    const canHoverWA = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+    if (canHoverWA) {
+      waWidget.addEventListener('mouseenter', () => {
+        isHoveringWA = true;
+        clearTimeout(waCloseTimer);
+        waChatBox.classList.add('open');
+        showMsgs();
+      });
+
+      waWidget.addEventListener('mouseleave', () => {
+        isHoveringWA = false;
+        waCloseTimer = setTimeout(() => {
+          if (!isHoveringWA) waChatBox.classList.remove('open');
+        }, 400);
+      });
+    }
+
+    function autoOpenWA() {
+      if (isHoveringWA) return;          // don't fight an active hover
+      waChatBox.classList.add('open');
+      showMsgs();
+      setTimeout(() => {
+        if (!isHoveringWA) waChatBox.classList.remove('open');
+      }, 5000);
+    }
+
+    function scheduleNextAutoOpen() {
+      const randomDelay = Math.random() * 25000 + 20000; // next pop in 20–45s — tune as you like
+      setTimeout(() => {
+        autoOpenWA();
+        scheduleNextAutoOpen();
+      }, randomDelay);
+    }
+
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('waTooltip').classList.add('show');
+        setTimeout(() => {
+          autoOpenWA();              // first auto-open, right after full load
+          scheduleNextAutoOpen();    // then keep popping at random intervals
+        }, 1200);
+      }, 2500);
+    });
+
+    // ═══ SCROLL REVEAL ═══
+    const ro = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }); }, { threshold: .1 });
+    document.querySelectorAll('.rv').forEach(el => ro.observe(el));
+
+    // ═══ COUNTER ANIMATION ═══
+    const co = new IntersectionObserver(es => {
+      es.forEach(e => {
+        if (e.isIntersecting) {
+          const el = e.target, target = +el.dataset.target, dur = 1800, step = target / dur * 16;
+          let cur = 0; const t = setInterval(() => { cur = Math.min(cur + step, target); el.textContent = (target > 99 ? Math.round(cur) : Math.round(cur)) + (target === 98 ? '%' : target === 1000 ? '+' : '+'); if (cur >= target) clearInterval(t); }, 16);
+          co.unobserve(el);
+        }
+      });
+    }, { threshold: .5 });
+    document.querySelectorAll('.count-num').forEach(el => co.observe(el));
+
+    // ═══ FAQ ═══
+    function faqToggle(el) {
+      const a = el.nextElementSibling, open = el.classList.contains('open');
+      document.querySelectorAll('.fq').forEach(q => { q.classList.remove('open'); q.nextElementSibling.classList.remove('open'); });
+      if (!open) { el.classList.add('open'); a.classList.add('open'); }
+    }
+
+    // ═══ FORM ═══
+    function goWA() {
+      const fullName = document.getElementById('fullName');
+      const email = document.getElementById('email');
+      const service = document.getElementById('service');
+      const engField = document.getElementById('engField');
+
+      // checkValidity() triggers native browser validation messages
+      if (!fullName.checkValidity() || !email.checkValidity() || !service.checkValidity() || !engField.checkValidity()) {
+        fullName.reportValidity();
+        email.reportValidity();
+        service.reportValidity();
+        engField.reportValidity();
+        return; // stop here if anything is invalid
+      }
+
+      const text = `Hi, I'd like a free quote.\nName: ${fullName.value}\nEmail: ${email.value}\nService: ${service.value}\nEngineering Field: ${engField.value}`;
+      const phone = "923286054236";
+      window.open(`https://api.whatsapp.com/send/?phone=${phone}&text=${encodeURIComponent(text)}`, '_blank');
+    }
+  </script>
+</body>
+
+</html>
